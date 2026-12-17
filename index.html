@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lendi Institute – Department of CSE</title>
+</head>
+<body>
+  <header>
+    <h1>Lendi Institute of Engineering and Technology</h1>
+    <p><i>Department of Computer Science and Engineering</i></p>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#courses">Courses</a> |
+      <a href="#timetable">Timetable</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About the Department</h2>
+      <p>The department was started in <b>2008</b> and offers <mark>B.Tech</mark> and <mark>M.Tech</mark> programmes.
+         Our labs teach <i>Web Technologies</i>, <u>Data Structures</u> and more.</p>
+      <p>Water is H<sub>2</sub>O and the area of a square is a<sup>2</sup>.</p>
+      <img src="lendi.jpg" alt="College campus" width="480">
+      <p>Visit the <a href="https://www.w3.org/" target="_blank">W3C website</a> to learn more about HTML standards.</p>
+    </section>
+
+    <section id="courses">
+      <h2>Courses Offered</h2>
+      <h3>Ordered list – steps to join</h3>
+      <ol type="1">
+        <li>Fill the online application</li>
+        <li>Attend counselling</li>
+        <li>Pay the fee and join</li>
+      </ol>
+      <h3>Unordered list – labs</h3>
+      <ul>
+        <li>Web Technologies Lab</li>
+        <li>Database Lab
+          <ul><li>MySQL</li><li>MongoDB</li></ul>
+        </li>
+        <li>Python Lab</li>
+      </ul>
+      <h3>Description list – terms</h3>
+      <dl>
+        <dt>HTML</dt><dd>HyperText Markup Language – the structure of a web page.</dd>
+        <dt>CSS</dt><dd>Cascading Style Sheets – the look of a web page.</dd>
+      </dl>
+    </section>
+
+    <section id="timetable">
+      <h2>Lab Timetable</h2>
+      <table border="1" cellpadding="8">
+        <caption>III B.Tech II Sem – Section A</caption>
+        <tr><th>Day</th><th>9:00 – 12:00</th><th>1:00 – 4:00</th></tr>
+        <tr><td>Monday</td><td>WT Lab</td><td rowspan="2">Project work</td></tr>
+        <tr><td>Wednesday</td><td>DBMS Lab</td></tr>
+        <tr><td>Friday</td><td colspan="2">Seminar and Library</td></tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Enquiry Form</h2>
+      <form action="#" method="post">
+        <p><label for="name">Name:</label> <input type="text" id="name" name="name" required></p>
+        <p><label for="email">Email:</label> <input type="email" id="email" name="email" required></p>
+        <p>Gender: <input type="radio" name="gender" id="m" value="M"><label for="m">Male</label>
+                   <input type="radio" name="gender" id="f" value="F"><label for="f">Female</label></p>
+        <p>Interests: <input type="checkbox" name="i" value="web"> Web <input type="checkbox" name="i" value="ai"> AI</p>
+        <p><label for="branch">Branch:</label>
+          <select id="branch" name="branch"><option>CSE</option><option>ECE</option><option>EEE</option></select></p>
+        <p><label for="msg">Message:</label><br><textarea id="msg" name="msg" rows="4" cols="40"></textarea></p>
+        <p><input type="submit" value="Send"> <input type="reset" value="Clear"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Department of CSE · <a href="#">Back to top</a></p>
+  </footer>
+</body>
+</html>
